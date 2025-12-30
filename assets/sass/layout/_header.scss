@@ -1,0 +1,46 @@
+.header {
+    display: flex;
+    align-items: center;
+    height: 70px;
+    width: 100%;
+    position: fixed;
+    z-index: 999;
+    background-color: white;
+    &__nav {
+        display: flex;
+        gap: 40px;
+        justify-content: space-between;
+        align-items: center;
+        &__wrapper{
+            display: flex;
+            gap: 20px;
+        }
+        &__link {
+            img {
+                width: 46px;
+                height: 46px;
+                border-radius: 50%;
+            }
+            font-size: 27px;
+            color: $black;
+            i{
+                transition: all 0.3s ease;
+                &:hover{
+                    transform: rotate(20deg);
+                }
+            }
+        }
+        &__wrap{
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            .text{
+                @include text(400, $gray)
+            }
+            .name{
+                color: $black;
+                font-size: 19px;
+            }
+        }
+    }
+}

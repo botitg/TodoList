@@ -1,0 +1,155 @@
+.progress {
+    padding: 10px 0;
+    &__content {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        &__head {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            .title {
+                font-size: 19px;
+                font-weight: 700;
+                color: $black;
+            }
+            span {
+                width: 20px;
+                height: 20px;
+                background-color: #eee9ff;
+                border-radius: 50%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                color: $blue;
+                font-size: 14px;
+            }
+        }
+        &__wrap {
+            display: flex;
+            gap: 16px;
+            overflow: auto;
+            &::-webkit-scrollbar {
+                width: 0rem;
+                height: 0rem;
+            }
+            .card {
+                padding: 18px;
+                display: flex;
+                flex-direction: column;
+                gap: 12px;
+                min-width: 220px;
+                flex: 1;
+                border-radius: 19px;
+                &:nth-child(1) {
+                    background-color: #e7f3ff;
+                }
+                &:nth-child(2) {
+                    background-color: #ffe9e1;
+                    .card__head {
+                        .card__head__icon {
+                            color: #ff9142;
+                            background-color: #ffe6d4;
+                        }
+                    }
+                    .line{
+                        &::before{
+                        content: "";
+                        width: 50%;
+                        height: 7px;
+                        background-color: #FF7D53;
+                        border-radius: 3px;
+                        left: 0;
+                        top: 0;
+                        position: absolute;
+                    }
+                    }
+                }
+                &:nth-child(3) {
+                    background-color: #ede4ff;
+                    .card__head {
+                        .card__head__icon {
+                            color: #9260f4;
+                            background-color: #ede4ff;
+                        }
+                    }
+                    .line{
+                        &::before{
+                        content: "";
+                        width: 40%;
+                        height: 7px;
+                        background-color: #9260F4;
+                        border-radius: 3px;
+                        left: 0;
+                        top: 0;
+                        position: absolute;
+                    }
+                    }
+                }
+                &:nth-child(4) {
+                    background-color: #fff6d4;
+                    .card__head {
+                        .card__head__icon {
+                            color: #ffd12e;
+                            background-color: #fff6d4;
+                        }
+                    }
+                    .line{
+                        &::before{
+                        content: "";
+                        width: 20%;
+                        height: 7px;
+                        background-color: #ffd12e;
+                        border-radius: 3px;
+                        left: 0;
+                        top: 0;
+                        position: absolute;
+                    }
+                    }
+                }
+                &__head {
+                    display: flex;
+                    gap: 10px;
+                    justify-content: space-between;
+                    &__title {
+                        font-size: 13px;
+                        color: $gray;
+                    }
+                    &__icon {
+                        width: 24px;
+                        height: 24px;
+                        background-color: #ffe4f2;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        color: #f478b8;
+                        font-size: 14px;
+                        border-radius: 50%;
+                    }
+                }
+                &__info {
+                    font-size: 14px;
+                    color: $black;
+                    font-weight: 600;
+                }
+                .line{
+                    width: 100%;
+                    height: 7px;
+                    border-radius: 3px;
+                    background-color: $white;
+                    position: relative;
+                    &::before{
+                        content: "";
+                        width: 70%;
+                        height: 7px;
+                        background-color: #0087FF;
+                        border-radius: 3px;
+                        left: 0;
+                        top: 0;
+                        position: absolute;
+                    }
+                }
+            }
+        }
+    }
+}

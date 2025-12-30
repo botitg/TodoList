@@ -1,0 +1,179 @@
+.tasks {
+    padding: 10px 0;
+    margin-bottom: 70px;
+    &__content {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        position: relative;
+        .frame1 {
+            position: absolute;
+            top: -100px;
+            right: -87px;
+            transform: rotate(90deg);
+            height: 190px;
+            width: 360px;
+        }
+        .frame2 {
+            position: absolute;
+            top: 100px;
+            left: 0;
+            transform: rotate(-180deg);
+            height: 350px;
+        }
+        .frame3 {
+            position: absolute;
+            top: -290px;
+            left: -20px;
+        }
+        &__head {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+            .title {
+                font-size: 19px;
+                font-weight: 700;
+                color: $black;
+            }
+            span {
+                width: 20px;
+                height: 20px;
+                background-color: #eee9ff;
+                border-radius: 50%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                color: $blue;
+                font-size: 14px;
+            }
+        }
+        &__wrap {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            .card {
+                min-width: 300px;
+                flex: 1;
+                display: flex;
+                justify-content: space-between;
+                border-radius: 15px;
+                background-color: $white;
+                box-shadow: $listShadow;
+                padding: 15px;
+                z-index: 4;
+                margin: 0px 20px 0px 20px;
+                align-items: center;
+                &:nth-child(2) {
+                    .card__left__icon {
+                        color: #9260f4;
+                        background-color: #ede4ff;
+                    }
+                    .card__right__time {
+                        &:before {
+                            content: '';
+                            width: 100%;
+                            height: 100%;
+                            border: 5px solid #9260f4;
+                            z-index: 2;
+                            position: absolute;
+                            transition: all 0.3s ease;
+                            border-radius: 50%;
+                        }
+                    }
+                }
+                &:nth-child(3) {
+                    .card__left__icon {
+                        color: #ff9142;
+                        background-color: #ffe6d4;
+                    }
+                    .card__right__time {
+                        &:before {
+                            content: '';
+                            width: 100%;
+                            height: 100%;
+                            border: 5px solid #ff9142;
+                            z-index: 2;
+                            position: absolute;
+                            transition: all 0.3s ease;
+                            border-radius: 50%;
+                        }
+                    }
+                }
+                &:nth-child(4) {
+                    .card__left__icon {
+                        color: #ffd12e;
+                        background-color: #fff6d4;
+                    }
+                    .card__right__time {
+                        &:before {
+                            content: '';
+                            width: 100%;
+                            height: 100%;
+                            border: 5px solid #ffd12e;
+                            z-index: 2;
+                            position: absolute;
+                            transition: all 0.3s ease;
+                            border-radius: 50%;
+                        }
+                    }
+                }
+                &__left {
+                    display: flex;
+                    gap: 15px;
+                    align-items: center;
+                    &__icon {
+                        width: 28px;
+                        height: 28px;
+                        background-color: #ffe4f2;
+                        color: #f478b8;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        font-size: 14px;
+                        border-radius: 9px;
+                    }
+                    &__wrap {
+                        display: flex;
+                        flex-direction: column;
+                        gap: 7px;
+                        .title {
+                            @include text(600, $black);
+                        }
+                        .text {
+                            font-size: 11px;
+                            color: $gray;
+                            font-weight: 500;
+                        }
+                    }
+                }
+                &__right {
+                    &__time {
+                        width: 42px;
+                        height: 42px;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        border-radius: 50%;
+                        border: 5px solid #8764ff;
+                        transform: scale(1.2);
+                        position: relative;
+                        z-index: 1;
+                        transition: all 0.3s ease;
+                        color: $black;
+                        font-size: 11px;
+                        &:before {
+                            content: '';
+                            width: 100%;
+                            height: 100%;
+                            border: 5px solid #f478b8;
+                            z-index: 2;
+                            position: absolute;
+                            transition: all 0.3s ease;
+                            border-radius: 50%;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

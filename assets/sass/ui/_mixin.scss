@@ -1,0 +1,18 @@
+@mixin title($weight, $color){
+    font-weight: $weight;
+    color: $color;
+    font-size: 24px;
+
+}
+@mixin text($weight, $color){
+    font-weight: $weight;
+    color: $color;
+    font-size: 14px;
+}
+@mixin button($bg, $padding, $color, $radius, $fs){
+    font-size: $fs;
+    background-color: $bg;
+    padding: $padding;
+    color: $color;
+    border-radius: $radius;
+}

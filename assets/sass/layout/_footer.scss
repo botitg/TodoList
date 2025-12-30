@@ -1,0 +1,40 @@
+.footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    z-index: 999;
+    display: flex;
+    align-items: center;
+    &__nav {
+        display: flex;
+        gap: 10px;
+        justify-content: space-evenly;
+        align-items: center;
+        height: 60px;
+        background: #eee9ff;
+        border-radius: 32px 32px 0px 0px;
+        position: relative;
+        &__link {
+            font-size: 20px;
+            color: #5f33e1;
+            &:nth-child(3) {
+                font-size: 30px;
+                width: 45px;
+                height: 45px;
+                border-radius: 50%;
+                background-color: #5f33e1;
+                color: $white;
+                font-weight: 100;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                position: absolute;
+                top: -70%;
+                left: 50%;
+                transform: translate(-50%, 50%);
+                box-shadow: 2px 10px 18px 0px rgba(95, 51, 225, 0.49);
+                
+            }
+        }
+    }
+}
